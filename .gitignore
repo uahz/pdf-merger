@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build output
+.build/
+build/
+dist/
+*.spec
+*.exe
+*.zip
+assets/pdf_merger.png
+assets/pdf_merger.ico
+
+# Editors and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
