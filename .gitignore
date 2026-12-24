@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 *.pyo
+.pytest_cache/
+.gui_smoke_settings/
 
 # Virtual environments
 .venv/
