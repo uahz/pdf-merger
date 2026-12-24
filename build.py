@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import subprocess
-import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -68,6 +66,11 @@ def build() -> None:
         str(ASSETS / "pdf_merger.ico"),
         "--add-data",
         add_data,
+        # tkinterdnd2 自带 PyInstaller 钩子，显式声明 hidden import 防止 try/except 导入被漏收。
+        "--hidden-import",
+        "tkinterdnd2",
+        "--collect-all",
+        "tkinterdnd2",
         "--distpath",
         str(ROOT),
         "--workpath",
