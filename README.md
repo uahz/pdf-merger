@@ -37,10 +37,10 @@
 │  文件将按列表从上到下合并；可一次选择多个 PDF。    2 个文件  │
 ├─────────────────────────────────────────────────────────────┤
 │  顺序 │ 文件名称             │ 页数 │ 所在文件夹             │
-│  1    │ 第一部分.pdf         │  12  │ C:\\Documents\\PDF      │
-│  2    │ 第二部分.pdf         │   8  │ C:\\Documents\\PDF      │
+│  1    │ 第一部分.pdf         │  12  │ C:\Documents\PDF      │
+│  2    │ 第二部分.pdf         │   8  │ C:\Documents\PDF      │
 ├─────────────────────────────────────────────────────────────┤
-│  保存为  [ C:\\Documents\\PDF\\合并结果.pdf        ] [浏览…]     │
+│  保存为  [ C:\Documents\PDF\合并结果.pdf        ] [浏览…]     │
 │  [进度条与状态提示]                            [开始合并]     │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -55,7 +55,7 @@
 
 ```powershell
 python -m venv .venv
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 pip install -r requirements.txt
 python app.py
 ```
